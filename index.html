@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+    <audio id="bgMusic" src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" loop></audio>
+    <audio id="winSound" src="https://www.myinstants.com/media/sounds/smb_stage_clear.mp3" hidden></audio>
+
+
+    <canvas id="starry-background"></canvas>
+   
+    <main class="main">
+      <h1 class="title">TIC - TAC - TOE</h1>
+      <button class="startButton">Start</button>
+      
+      <section class="startSection">
+          
+          <div class="playerDiv">
+            <div class="playerContainer">
+              <figure class="playerIcon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-round-pen-icon lucide-user-round-pen"><path d="M2 21a8 8 0 0 1 10.821-7.487"/><path d="M21.378 16.626a1 1 0 0 0-3.004-3.004l-4.01 4.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"/><circle cx="10" cy="8" r="5"/></svg>
+              </figure> 
+            </div>
+            <form class="playerForm">
+               <input type="text" class="playerName" id="player1Name" placeholder="Player 1 Name (X)" required>
+            </form>
+          </div>
+
+          <div class="playerDiv">
+            <div class="playerContainer">
+              <figure class="playerIcon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-round-pen-icon lucide-user-round-pen"><path d="M2 21a8 8 0 0 1 10.821-7.487"/><path d="M21.378 16.626a1 1 0 0 0-3.004-3.004l-4.01 4.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"/><circle cx="10" cy="8" r="5"/></svg>
+              </figure> 
+            </div>
+            <form class="playerForm">
+               <input type="text" class="playerName" id="player2Name" placeholder="Player 2 Name (O)" required>
+            </form>
+          </div>
+          <button class="startGameButton">Start Game</button>
+        </section>
+
+
+
+        <section class="gameSection">
+        <div class="playerScoreDiv">
+          <figure class="playerIcon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-round-pen-icon lucide-user-round-pen"><path d="M2 21a8 8 0 0 1 10.821-7.487"/><path d="M21.378 16.626a1 1 0 0 0-3.004-3.004l-4.01 4.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"/><circle cx="10" cy="8" r="5"/></svg>
+          </figure>
+          <span class="playerScoreName" id="player1ScoreName">Player X</span>
+          <span class="playerScore">0</span>
+        </div>
+        
+        <div class="gameGrid">
+          <div class="gameCell" data-index="0"></div>
+          <div class="gameCell" data-index="1"></div>
+          <div class="gameCell" data-index="2"></div>
+          <div class="gameCell" data-index="3"></div>
+          <div class="gameCell" data-index="4"></div>
+          <div class="gameCell" data-index="5"></div>
+          <div class="gameCell" data-index="6"></div>
+          <div class="gameCell" data-index="7"></div>
+          <div class="gameCell" data-index="8"></div>
+        </div>
+        <div class="playerScoreDiv">
+          <figure class="playerIcon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-round-pen-icon lucide-user-round-pen"><path d="M2 21a8 8 0 0 1 10.821-7.487"/><path d="M21.378 16.626a1 1 0 0 0-3.004-3.004l-4.01 4.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"/><circle cx="10" cy="8" r="5"/></svg>
+          </figure>
+          <span class="playerScoreName" id="player2ScoreName">Player O</span>
+          <span class="playerScore">0</span>
+        </div>
+        <button class="resetButton">Reset Game</button>
+      </section>
+
+    </main>
+    <script src="main.js"></script>
+</body>
+</html>
+
+
